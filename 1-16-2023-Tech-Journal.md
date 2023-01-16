@@ -7,3 +7,10 @@ Today we went over the syllabus and discussed the basics functioning of the prot
 -UDP Protocol are connections without connections, this protocol send information quickly without keeping a memory of each connection.
 -Routers serve as the core of a network. 
 -If a connection is too far to communicate, a network can pass information through multiple computers like a game of telephone, this can also result in a loss of information. To combat this we use methods to make sure that the information is correct.
+-Routers use IP's for distribution and identity, so within a network there can be numerous identifying IPs, 192.168.1.100, 192.168.1.101 etc.
+-The network link codes the waves that are a connection into the ones and zeros that are later uncoded into information.
+-The Physical layer is cables, etc.
+-The Five layers of the internet are as follows, Application, Transport, Network, Data Link, and Physical
+-The network core is a mesh of interconnected routers.
+-Packet switching - Host forward connections to the right place, this uses a routing algorithm to keep track of the destination so host is sending to the right place in real time. 
+-There a two types of methods used to transmit packets, store & forward, where the entire packet must arrive in one piece, and queuing and loss where the packets sit in a queue until they are sent through, quality can be lost here
