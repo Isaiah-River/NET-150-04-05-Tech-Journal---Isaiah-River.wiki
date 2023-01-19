@@ -14,3 +14,5 @@ Today we went over the syllabus and discussed the basics functioning of the prot
 -The network core is a mesh of interconnected routers.
 -Packet switching - Host forward connections to the right place, this uses a routing algorithm to keep track of the destination so host is sending to the right place in real time. 
 -There a two types of methods used to transmit packets, store & forward, where the entire packet must arrive in one piece, and queuing and loss where the packets sit in a queue until they are sent through, quality can be lost here
+
+For the pre-lab we installed the virtual machine software, and installed a virtual copy of Linux. After this we launched Wireshark and submitted a screenshot of the application scanning for network information.
