@@ -1,0 +1,33 @@
+For the lab today we worked in the Windows 10 virtual machine. After logging into the machine, we were instructed to turn off the Windows Firewall for both public and private networks. After this we went to the command prompt and ran the ipconfig command and copied IPv4 address, subnet mask, and the default gateway. 
+
+IPv4: 192.168.3.139
+Subnet Mask: 255.255.255.0
+Default Gateway: 192.168.3.250
+
+After this we ran the command ipconfig /all to get the physical address as well as the DNS servers.
+
+
+
+Physical Adress: 00-0C-29-27-CE-5C
+DNS Servers:  192.168.4.4
+		192.168.4.5
+192.168.4.3
+
+After this we used the ping command to ping our default gateway- 
+
+And then we pinged www.google.com
+
+After this we were instructed to ping one of the neighboring users, but I was not able to complete this as class came to an end before I could get the IP of someone around me. 
+
+Then I ran the command tracert www.google.com to follow each workstation between me and google.
+
+
+
+After this I ran the command nslookup and filled the query with bing.com
+It appears that there are 3 addresses assigned to bing.com
+
+
+When using the same command to lookup www.champlain.edu, these were the results
+
+With just one address assigned.
+
