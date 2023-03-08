@@ -3,4 +3,4 @@ conf t
 router rip
 version 2
 network  x.x.x.x (adds the network to rip)
-This resolved my issues and I was able to ping successfully from the various servers.
+This resolved my issues and I was able to ping successfully from the various servers. As far as takeaways, I think I should email my professor earlier than assuming that I did everything wrong and spend hours trying to diagnose the issue.
